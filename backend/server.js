@@ -43,9 +43,7 @@ app.use((req, res, next) => {
     console.log("Time:", new Date().toISOString());
     console.log("Method:", req.method);
     console.log("URL:", req.originalUrl);
-    console.log("IP:", req.ip);
     console.log("Query:", req.query);
-    console.log("Params:", req.params);
     if (["POST", "PUT", "PATCH"].includes(req.method)) {
         console.log("Body:", req.body);
     }
