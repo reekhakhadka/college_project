@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Settings - Admin Dashboard</title>
+    <link rel="stylesheet" href="admindashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">poisoo</h2>
+        <ul>
+            <li onclick="location.href='admindashboard.html'">Dashboard</li>
+            <li onclick="location.href='userspage.html'">Users</li>
+            <li onclick="location.href='reports.html'">Reports</li>
+            <li class="active">Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <input type="text" placeholder="Search settings">
+            <div class="profile">Admin</div>
+        </header>
+
+        <!-- Settings Form -->
+        <section class="table-section">
+            <h3>Admin Settings</h3>
+
+            <form>
+                <table>
+                    <tr>
+                        <td>Admin Name</td>
+                        <td><input type="text" value="Admin" style="width:100%; padding:8px;"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Email</td>
+                        <td><input type="email" value="admin@poisoo.com" style="width:100%; padding:8px;"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Phone</td>
+                        <td><input type="text" value="9800000000" style="width:100%; padding:8px;"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Change Password</td>
+                        <td><input type="password" placeholder="New Password" style="width:100%; padding:8px;"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Currency</td>
+                        <td>
+                            <select style="width:100%; padding:8px;">
+                                <option>Rs. (NPR)</option>
+                                <option>INR</option>
+                                <option>USD</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td>
+                            <button type="submit" style="
+                                padding:10px 20px;
+                                background:#4f46e5;
+                                color:white;
+                                border:none;
+                                border-radius:6px;
+                                cursor:pointer;">
+                                Save Changes
+                            </button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

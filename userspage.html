@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Users - Admin Dashboard</title>
+    <link rel="stylesheet" href="admindashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">poisoo</h2>
+        <ul>
+            <li onclick="location.href='admindashboard.html'">Dashboard</li>
+            <li class="active">Users</li>
+            <li onclick="location.href='reports.html'">Reports</li>
+            <li onclick="location.href='settings.html'">Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <input type="text" placeholder="Search users">
+            <div class="profile">Admin</div>
+        </header>
+
+        <!-- Users Table -->
+        <section class="table-section">
+            <h3>Registered Users</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>User ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Status</th>
+                        <th>Joined Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>U001</td>
+                        <td>Ram Sharma</td>
+                        <td>ram@gmail.com</td>
+                        <td>9800000001</td>
+                        <td class="income-text">Active</td>
+                        <td>2024-12-01</td>
+                    </tr>
+
+                    <tr>
+                        <td>U002</td>
+                        <td>Sita Karki</td>
+                        <td>sita@gmail.com</td>
+                        <td>9800000002</td>
+                        <td class="income-text">Active</td>
+                        <td>2024-12-10</td>
+                    </tr>
+
+                    <tr>
+                        <td>U003</td>
+                        <td>Hari Thapa</td>
+                        <td>hari@gmail.com</td>
+                        <td>9800000003</td>
+                        <td class="expense-text">Inactive</td>
+                        <td>2024-11-25</td>
+                    </tr>
+
+                    <tr>
+                        <td>U004</td>
+                        <td>Gita Rai</td>
+                        <td>gita@gmail.com</td>
+                        <td>9800000004</td>
+                        <td class="income-text">Active</td>
+                        <td>2025-01-05</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

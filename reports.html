@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reports - Admin Dashboard</title>
+    <link rel="stylesheet" href="admindashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">poisoo</h2>
+        <ul>
+            <li onclick="location.href='admindashboard.html'">Dashboard</li>
+            <li onclick="location.href='userspage.html'">Users</li>
+            <li class="active">Reports</li>
+            <li onclick="location.href='settings.html'">Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <input type="text" placeholder="Search reports">
+            <div class="profile">Admin</div>
+        </header>
+
+        <!-- Report Summary Cards -->
+        <section class="cards">
+            <div class="card income">
+                <h3>Total Income</h3>
+                <p>Rs. 250,000</p>
+            </div>
+
+            <div class="card expense">
+                <h3>Total Expense</h3>
+                <p>Rs. 195,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Net Balance</h3>
+                <p>Rs. 55,000</p>
+            </div>
+        </section>
+
+        <!-- Reports Table -->
+        <section class="table-section">
+            <h3>Monthly Financial Report</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Total Income (Rs.)</th>
+                        <th>Total Expense (Rs.)</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>January 2025</td>
+                        <td>120,000</td>
+                        <td>95,000</td>
+                        <td class="income-text">Profit</td>
+                    </tr>
+                    <tr>
+                        <td>December 2024</td>
+                        <td>90,000</td>
+                        <td>100,000</td>
+                        <td class="expense-text">Loss</td>
+                    </tr>
+                    <tr>
+                        <td>November 2024</td>
+                        <td>80,000</td>
+                        <td>65,000</td>
+                        <td class="income-text">Profit</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
