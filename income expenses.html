@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="css/incomeexpenses.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>Dashboards</h1>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                    </svg>
+                    Search ⌘K
+                </button>
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    Orders
+                </button>
+                <button class="nav-item active">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    </svg>
+                    Add Product
+                </button>
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    Add Income
+                </button>
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    Add Expense
+                </button>
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                        <line x1="7" y1="7" x2="7.01" y2="7"/>
+                    </svg>
+                    Add Category
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="nav-item">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    User/Settings
+                </button>
+                <div class="footer-text">© 2025, Made with ❤️ by Poisoo</div>
+                <div class="footer-links">
+                    <a href="#">License</a>
+                    <span>•</span>
+                    <a href="#">More Themes</a>
+                    <a href="#">Documentation</a>
+                    <span>•</span>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <div class="header-left">
+                    <h2>Add a new product</h2>
+                    <div class="header-subtitle">Orders placed across your store</div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary">Discard</button>
+                    <button class="btn btn-secondary">Save Draft</button>
+                    <button class="btn btn-primary">Publish Product</button>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="grid">
+                    <!-- Left Column -->
+                    <div class="left-column">
+                        <!-- Product Information -->
+                        <div class="card">
+                            <h3 class="card-title">Product information</h3>
+                            <div class="form-group">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-input" id="productName" placeholder="Product Title">
+                            </div>
+                            <div class="grid-cols-2">
+                                <div class="form-group">
+                                    <label class="form-label">SKU</label>
+                                    <input type="text" class="form-input" id="sku" placeholder="SKU">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Barcode</label>
+                                    <input type="text" class="form-input" id="barcode" placeholder="0123-4567">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Description (Optional)</label>
+                                <textarea class="form-textarea" id="description" rows="4" placeholder="Label"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Pricing -->
+                        <div class="card">
+                            <h3 class="card-title">Pricing</h3>
+                            <div class="grid-cols-2">
+                                <div class="form-group">
+                                    <label class="form-label">Base Price</label>
+                                    <input type="text" class="form-input" id="price" placeholder="Price">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Discounted Price</label>
+                                    <input type="text" class="form-input" id="discountedPrice" placeholder="Discounted Price">
+                                </div>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" class="checkbox" id="chargeTax">
+                                <label class="checkbox-label" for="chargeTax">Charge tax on this product</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" class="checkbox" id="inStock" checked>
+                                <label class="checkbox-label" for="inStock">In stock</label>
+                            </div>
+                        </div>
+
+                        <!-- Product Image -->
+                        <div class="card">
+                            <h3 class="card-title">Product Image</h3>
+                            <div class="upload-area">
+                                <svg class="upload-icon icon-lg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <p class="upload-text">Drag and drop your image here</p>
+                                <p style="font-size: 14px; color: #9ca3af; margin-bottom: 16px;">or</p>
+                                <div class="upload-btn">Browse Image</div>
+                                <p style="font-size: 12px; color: #9ca3af; margin-top: 16px;">Add media from URL</p>
+                            </div>
+                        </div>
+
+                        <!-- Variants -->
+                        <div class="card">
+                            <h3 class="card-title">Variants</h3>
+                            <div class="form-group">
+                                <label class="form-label">Options</label>
+                                <input type="text" class="form-input" placeholder="Size" style="margin-bottom: 8px;">
+                                <input type="text" class="form-input" placeholder="Enter size">
+                            </div>
+                            <button class="text-link">+ Add another option</button>
+                        </div>
+
+                        <!-- Inventory -->
+                        <div class="card">
+                            <h3 class="card-title">Inventory</h3>
+                            <div class="inventory-group">
+                                <input type="number" class="form-input" id="addQuantity" placeholder="Add Quantity">
+                                <button class="btn btn-primary" onclick="restockProduct()">Confirm</button>
+                            </div>
+                            <button class="text-link">Restock</button>
+                        </div>
+
+                        <!-- Shipping -->
+                        <div class="card">
+                            <h3 class="card-title">Shipping</h3>
+                            <div class="shipping-option">
+                                <span class="shipping-label">Global Delivery</span>
+                                <input type="checkbox" class="checkbox">
+                            </div>
+                            <div class="shipping-option">
+                                <span class="shipping-label">Attributes</span>
+                                <input type="checkbox" class="checkbox">
+                            </div>
+                            <div class="shipping-option">
+                                <span class="shipping-label">Advanced</span>
+                                <input type="checkbox" class="checkbox">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="right-column">
+                        <!-- Organize -->
+                        <div class="card">
+                            <h3 class="card-title">Organize</h3>
+                            <div class="form-group">
+                                <label class="form-label">Vendor</label>
+                                <select class="form-select" id="vendor">
+                                    <option value="">Select Vendor</option>
+                                    <option value="vendor1">Vendor 1</option>
+                                    <option value="vendor2">Vendor 2</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Category</label>
+                                <select class="form-select" id="category">
+                                    <option value="">Select Category</option>
+                                    <option value="electronics">Electronics</option>
+                                    <option value="clothing">Clothing</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Collection</label>
+                                <select class="form-select" id="collection">
+                                    <option value="">Select Collection</option>
+                                    <option value="summer">Summer Collection</option>
+                                    <option value="winter">Winter Collection</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Status</label>
+                                <select class="form-select" id="status">
+                                    <option value="Published">Published</option>
+                                    <option value="Draft">Draft</option>
+                                    <option value="Archived">Archived</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Tags</label>
+                                <div class="tags-container" id="tagsContainer"></div>
+                                <div class="tag-input-group">
+                                    <input type="text" class="form-input" id="tagInput" placeholder="Enter Tags">
+                                    <button class="btn btn-primary btn-icon" onclick="addTag()">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stock Stats -->
+                        <div class="card">
+                            <h3 class="card-title">Options</h3>
+                            <div class="stat-row">
+                                <span class="stat-label">Product in stock now:</span>
+                                <span class="stat-value" id="currentStock">8</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Product in transit:</span>
+                                <span class="stat-value" id="inTransit">62</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Last time restocked:</span>
+                                <span class="stat-value" id="lastRestocked">24th June, 2023</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Total stock over lifetime:</span>
+                                <span class="stat-value" id="totalStock">2,430</span>
+                            </div>
+                        </div>
+
+                        <!-- User Settings -->
+                        <div class="user-card">
+                            <div class="user-header">
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="12" cy="7" r="4"/>
+                                </svg>
+                                <h3 class="card-title" style="margin: 0;">User</h3>
+                            </div>
+                            <p class="user-description">Keep your account secure with authentication step.</p>
+                            <button class="settings-btn">
+                                <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M12 1v6m0 6v6m5.66-13.66L15 7m-6 6-2.66 2.66M23 12h-6m-6 0H1m20.66 5.66L19 15m-6-6-2.66-2.66"/>
+                                </svg>
+                                Security Settings
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script>
+    // ================= STATE =================
+    let tags = [];
+
+    let stockData = {
+        currentStock: 8,
+        inTransit: 62,
+        totalStock: 2430,
+        lastRestocked: '24th June, 2023'
+    };
+
+    // ================= ADD PRODUCT =================
+    document.getElementById('publishProduct').addEventListener('click', () => {
+
+        const payload = {
+            name: document.getElementById('productName').value,
+            sku: document.getElementById('sku').value,
+            barcode: document.getElementById('barcode').value,
+            description: document.getElementById('description').value,
+            price: document.getElementById('price').value,
+            discountedPrice: document.getElementById('discountedPrice').value,
+            chargeTax: document.getElementById('chargeTax').checked,
+            inStock: document.getElementById('inStock').checked,
+            quantity: document.getElementById('addQuantity').value || 0,
+            vendor: document.getElementById('vendor').value,
+            category: document.getElementById('category').value,
+            collection: document.getElementById('collection').value,
+            status: document.getElementById('status').value,
+            tags: tags
+        };
+
+        fetch("api/add_product.php", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+        })
+        .then(res => res.json())
+        .then(data => {
+            alert(data.message);
+            if (data.success) location.reload();
+        })
+        .catch(err => console.error(err));
+    });
+
+    // ================= TAGS =================
+    function addTag() {
+        const input = document.getElementById('tagInput');
+        const tag = input.value.trim();
+
+        if (tag) {
+            tags.push(tag);
+            renderTags();
+            input.value = '';
+        }
+    }
+
+    function renderTags() {
+        const container = document.getElementById('tagsContainer');
+        container.innerHTML = tags.map((tag, index) => `
+            <div class="tag">
+                ${tag}
+                <button class="tag-remove" onclick="removeTag(${index})">×</button>
+            </div>
+        `).join('');
+    }
+
+    function removeTag(index) {
+        tags.splice(index, 1);
+        renderTags();
+    }
+
+    // ================= INVENTORY =================
+    function restockProduct() {
+        const input = document.getElementById('addQuantity');
+        const quantity = parseInt(input.value) || 0;
+
+        if (quantity > 0) {
+            stockData.currentStock += quantity;
+            stockData.totalStock += quantity;
+
+            stockData.lastRestocked = new Date().toLocaleDateString('en-GB');
+            updateStockDisplay();
+            input.value = '';
+        }
+    }
+
+    function updateStockDisplay() {
+        document.getElementById('currentStock').textContent = stockData.currentStock;
+        document.getElementById('inTransit').textContent = stockData.inTransit;
+        document.getElementById('lastRestocked').textContent = stockData.lastRestocked;
+        document.getElementById('totalStock').textContent = stockData.totalStock.toLocaleString();
+    }
+
+    updateStockDisplay();
+</script>
+
+</body>
+</html>
